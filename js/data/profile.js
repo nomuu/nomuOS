@@ -67,13 +67,13 @@ window.NomuProfile = {
       { name: "Photopify", description: "Converts images locally in your browser using hardware acceleration — no uploads.", url: "https://imronaldmendoza.com/Projects/Photopify", icon: "fas fa-camera-retro", tags: ["Privacy"] },
       { name: "Loanatic", description: "Real-time amortization schedules and financial summaries for debt-tracking.", url: "https://imronaldmendoza.com/Projects/Loanatic", icon: "fas fa-hand-holding-usd", tags: ["Fintech"] },
       { name: "Markipify", description: "Diagonal watermark security tool for media protection.", url: "https://imronaldmendoza.com/Projects/Markipify", icon: "fas fa-file-signature", tags: ["Media Security"] },
+      { name: "NxtHRISuite", description: "People, time, and pay in one place: HRIS and payroll software for Philippine businesses.", url: "https://nxthrisuite.vercel.app/", icon: "fas fa-users", tags: ["HR / Payroll"] },
     ],
     others: [
       { name: "All Codes", description: "Count lines of code in your project files across multiple languages.", url: "https://imronaldmendoza.com/Projects/Allcodes/home.html", icon: "fas fa-file-code" },
       { name: "Beaniria", description: "Sleek online presence for a premium coffee bean shop.", url: "https://beaniria.my.canva.site/beaniria", icon: "fas fa-coffee" },
       { name: "JSONate", description: "Excel to JSON dataset converter using JavaScript.", url: "https://imronaldmendoza.com/Projects/JSONate", icon: "fas fa-database" },
       { name: "Fast Forward", description: "Responsive logistics landing page with smooth animations.", url: "https://fastforwardfreight.ph", icon: "fas fa-truck-fast" },
-      { name: "NxtHRISuite", description: "HRIS software for Philippine businesses, built with Next.js.", url: "https://nxthrisuite.vercel.app/", icon: "fas fa-users" },
     ],
   },
 

@@ -72,6 +72,7 @@ window.NomuFS = (function () {
                     "marsh.txt": { type: "file", content: "Marsh — AI / Fact-Check\nFake-news checker: web portal + Android app with on-device OCR.\nhttps://hellomarsh.app/\n" },
                     "photopify.txt": { type: "file", content: "Photopify — Privacy\nLocal in-browser image conversion, no uploads.\n" },
                     "loanatic.txt": { type: "file", content: "Loanatic — Fintech\nReal-time amortization schedules and financial summaries.\n" },
+                    "nxthrisuite.txt": { type: "file", content: "NxtHRISuite — HR / Payroll\nHRIS and payroll software for Philippine businesses.\nhttps://nxthrisuite.vercel.app/\n" },
                   },
                 },
                 "skills.txt": {
