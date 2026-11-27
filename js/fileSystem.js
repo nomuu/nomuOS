@@ -78,12 +78,15 @@ window.NomuFS = (function () {
                 "skills.txt": {
                   type: "file",
                   content:
-                    "Languages:   C#, HTML, CSS, JS, SQL\n" +
-                    "Frameworks:  .NET, ASP.NET, Bootstrap\n" +
-                    "Databases:   SQL Server, MySQL, Postgre\n" +
-                    "Tools/Cloud: Git, VS 2022, Azure (SSO)\n" +
-                    "RPA / AI:    UiPath, OCR, DU, APIs, Kiro CLI, Claude Code\n" +
-                    "Site Admin:  Security, Server Mgmt\n",
+                    "Programming Languages: C#, HTML, CSS, JavaScript, SQL\n" +
+                    "Frameworks & Libraries: .NET, ASP.NET, Bootstrap\n" +
+                    "Database Management: SQL Server, MySQL, MSSQL, PostgreSQL\n" +
+                    "Cloud & DevOps: Azure (Container Instances/Apps, SSO Integration), Docker, AWS EC2, Cloud Migration, Server Management\n" +
+                    "Automation & AI Tools: UiPath Document Understanding (OCR), Claude Code, Kiro CLI, AI-Assisted Development\n" +
+                    "Tools & Platforms: Git, Visual Studio, Azure (SSO Integration)\n" +
+                    "Web Development: Responsive Web Design, MVC Architecture\n" +
+                    "Website Administration: Security Vulnerability Fixes, Server Management, Site Maintenance\n" +
+                    "Others: Problem-Solving, Debugging\n",
                 },
                 "contact.txt": {
                   type: "file",

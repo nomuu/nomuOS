@@ -40,12 +40,15 @@ window.NomuProfile = {
   /* ---- 02. Skills ---- */
   skills: {
     techStack: [
-      { category: "LANGUAGES", skills: "C#, HTML, CSS, JS, SQL" },
-      { category: "FRAMEWORKS", skills: ".NET, ASP.NET, Bootstrap" },
-      { category: "DATABASES", skills: "SQL Server, MySQL, Postgre" },
-      { category: "TOOLS & CLOUD", skills: "Git, VS 2022, Azure (SSO)" },
-      { category: "RPA / AI", skills: "UiPath, OCR, DU, APIs, Kiro CLI, Claude Code" },
-      { category: "SITE ADMIN", skills: "Security, Server Mgmt" },
+      { category: "PROGRAMMING LANGUAGES", skills: "C#, HTML, CSS, JavaScript, SQL" },
+      { category: "FRAMEWORKS & LIBRARIES", skills: ".NET, ASP.NET, Bootstrap" },
+      { category: "DATABASE MANAGEMENT", skills: "SQL Server, MySQL, MSSQL, PostgreSQL" },
+      { category: "CLOUD & DEVOPS", skills: "Azure (Container Instances/Apps, SSO Integration), Docker, AWS EC2, Cloud Migration, Server Management" },
+      { category: "AUTOMATION & AI TOOLS", skills: "UiPath Document Understanding (OCR), Claude Code, Kiro CLI, AI-Assisted Development" },
+      { category: "TOOLS & PLATFORMS", skills: "Git, Visual Studio, Azure (SSO Integration)" },
+      { category: "WEB DEVELOPMENT", skills: "Responsive Web Design, MVC Architecture" },
+      { category: "WEBSITE ADMINISTRATION", skills: "Security Vulnerability Fixes, Server Management, Site Maintenance" },
+      { category: "OTHERS", skills: "Problem-Solving, Debugging" },
     ],
     coreStrengths: [
       { name: "Problem Solving & Debugging", percentage: 95 },
@@ -56,6 +59,7 @@ window.NomuProfile = {
     professionalDevelopment: [
       "Continuously exploring backend improvements and cloud integration (Azure, APIs).",
       "Currently studying advanced .NET Core and API design patterns to build more scalable enterprise solutions.",
+      "Actively upskilling in AI-driven automation and RPA development (UiPath, Document Understanding, and AI coding workflows) to transition into RPA Developer roles.",
     ],
   },
 
