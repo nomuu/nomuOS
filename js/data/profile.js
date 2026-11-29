@@ -68,7 +68,7 @@ window.NomuProfile = {
     featured: [
       { name: "Mockify", description: "Prepare for real-world interviews by practicing your own questions on your terms.", url: "https://mockify.imronaldmendoza.com", icon: "fas fa-microphone-alt", tags: ["AI / Career"] },
       { name: "Marsh", description: "Fact-checking buddy that tells you if what's on screen is fake news. Web portal + Android app with on-device OCR.", url: "https://hellomarsh.app/", icon: "fas fa-search", tags: ["AI / Fact-Check", "Mobile"] },
-      { name: "Photopify", description: "Converts images locally in your browser using hardware acceleration — no uploads.", url: "https://imronaldmendoza.com/Projects/Photopify", icon: "fas fa-camera-retro", tags: ["Privacy"] },
+      { name: "Misuri PC Builder", description: "Pick PC parts, check compatibility, and estimate gaming performance with a 3D view of your build.", url: "https://misuri-three.vercel.app/", icon: "fas fa-desktop", tags: ["PC Builder"] },
       { name: "Nvitado", description: "Online invitation maker: design, publish, and share digital invitations for weddings, birthdays, and other events.", url: "https://nvitado.com", icon: "fas fa-envelope-open-text", tags: ["Events / Invitations"] },
       { name: "Markipify", description: "Diagonal watermark security tool for media protection.", url: "https://imronaldmendoza.com/Projects/Markipify", icon: "fas fa-file-signature", tags: ["Media Security"] },
       { name: "NxtHRISuite", description: "People, time, and pay in one place: HRIS and payroll software for Philippine businesses.", url: "https://nxthrisuite.vercel.app/", icon: "fas fa-users", tags: ["HR / Payroll"] },
@@ -79,6 +79,7 @@ window.NomuProfile = {
       { name: "JSONate", description: "Excel to JSON dataset converter using JavaScript.", url: "https://imronaldmendoza.com/Projects/JSONate", icon: "fas fa-database" },
       { name: "Fast Forward", description: "Responsive logistics landing page with smooth animations.", url: "https://fastforwardfreight.ph", icon: "fas fa-truck-fast" },
       { name: "Loanatic", description: "Real-time amortization schedules and financial summaries for debt-tracking.", url: "https://imronaldmendoza.com/Projects/Loanatic", icon: "fas fa-hand-holding-usd" },
+      { name: "Photopify", description: "Converts images locally in your browser using hardware acceleration — no uploads.", url: "https://imronaldmendoza.com/Projects/Photopify", icon: "fas fa-camera-retro" },
     ],
   },
 

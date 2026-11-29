@@ -70,7 +70,7 @@ window.NomuFS = (function () {
                   children: {
                     "mockify.txt": { type: "file", content: "Mockify — AI / Career\nPractice real-world interviews with your own questions.\nhttps://mockify.imronaldmendoza.com\n" },
                     "marsh.txt": { type: "file", content: "Marsh — AI / Fact-Check\nFake-news checker: web portal + Android app with on-device OCR.\nhttps://hellomarsh.app/\n" },
-                    "photopify.txt": { type: "file", content: "Photopify — Privacy\nLocal in-browser image conversion, no uploads.\n" },
+                    "misuri.txt": { type: "file", content: "Misuri PC Builder — PC Builder\nPick PC parts, check compatibility and estimate gaming performance.\nhttps://misuri-three.vercel.app/\n" },
                     "nvitado.txt": { type: "file", content: "Nvitado — Events / Invitations\nOnline invitation maker for digital invitations.\nhttps://nvitado.com\n" },
                     "nxthrisuite.txt": { type: "file", content: "NxtHRISuite — HR / Payroll\nHRIS and payroll software for Philippine businesses.\nhttps://nxthrisuite.vercel.app/\n" },
                   },
