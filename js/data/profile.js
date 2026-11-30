@@ -68,7 +68,7 @@ window.NomuProfile = {
     featured: [
       { name: "Mockify", description: "Prepare for real-world interviews by practicing your own questions on your terms.", url: "https://mockify.imronaldmendoza.com", icon: "fas fa-microphone-alt", tags: ["AI / Career"] },
       { name: "Marsh", description: "Fact-checking buddy that tells you if what's on screen is fake news. Web portal + Android app with on-device OCR.", url: "https://hellomarsh.app/", icon: "fas fa-search", tags: ["AI / Fact-Check", "Mobile"] },
-      { name: "Misuri PC Builder", description: "Pick PC parts, check compatibility, and estimate gaming performance with a 3D view of your build.", url: "https://misuri-three.vercel.app/", icon: "fas fa-desktop", tags: ["PC Builder"] },
+      { name: "Misuri PC Builder", description: "Pick PC parts, check compatibility, and estimate gaming performance with a 3D view of your build.", url: "https://misuri.imronaldmendoza.com/", icon: "fas fa-desktop", tags: ["PC Builder"] },
       { name: "Nvitado", description: "Online invitation maker: design, publish, and share digital invitations for weddings, birthdays, and other events.", url: "https://nvitado.com", icon: "fas fa-envelope-open-text", tags: ["Events / Invitations"] },
       { name: "Markipify", description: "Diagonal watermark security tool for media protection.", url: "https://imronaldmendoza.com/Projects/Markipify", icon: "fas fa-file-signature", tags: ["Media Security"] },
       { name: "NxtHRISuite", description: "People, time, and pay in one place: HRIS and payroll software for Philippine businesses.", url: "https://nxthrisuite.vercel.app/", icon: "fas fa-users", tags: ["HR / Payroll"] },
